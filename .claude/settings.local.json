@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx prisma *)",
+      "Bash(npm run *)",
+      "Bash(curl -sf http://localhost:4000/api/health)",
+      "Bash(curl -s http://localhost:4000/api/health)",
+      "Bash(npx tsc *)",
+      "Bash(curl -sf http://localhost:4001/api/health)",
+      "Bash(curl *)",
+      "Bash(netstat -ano)",
+      "Bash(tasklist //FI \"IMAGENAME eq node.exe\")",
+      "Bash(taskkill //PID 28988 //F)",
+      "Bash(node -e ' *)",
+      "Bash(node *)",
+      "Bash(yes)",
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(tar -xzf \"C:/Users/rajpo/.claude/projects/D--FoodReels/f636f9bc-6bcd-45d6-8e55-d9a749bb5e51/tool-results/webfetch-1777105712218-nfkft9.bin\" -C \"/d/FoodReels/_design\")",
+      "Bash(cp \"C:/Users/rajpo/.claude/projects/D--FoodReels/f636f9bc-6bcd-45d6-8e55-d9a749bb5e51/tool-results/webfetch-1777105712218-nfkft9.bin\" /tmp/design.gz)",
+      "Bash(cd /tmp)",
+      "Bash(gunzip -c design.gz)",
+      "Read(//tmp/**)",
+      "Bash(ls -lh /tmp/design.*)",
+      "Bash(tar -xf /tmp/design.tar -C /d/FoodReels/_design)",
+      "Bash(npx --prefix /d/FoodReels/web tsc -p /d/FoodReels/web --noEmit)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(npx vite *)",
+      "Bash(taskkill //PID 3144 //F)",
+      "Bash(tasklist //FI \"PID eq 28728\" //FO LIST)",
+      "Bash(taskkill *)"
+    ]
+  }
+}
